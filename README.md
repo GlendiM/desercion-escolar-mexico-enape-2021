@@ -73,7 +73,7 @@ Tras limpiar los **32,343 registros originales** (eliminando 99 duplicados exact
 
 ## Fuente de Datos y Créditos
 
-- **Fuente oficial:** Instituto Nacional de Estadística y Geografía (**INEGI**) — *Encuesta Nacional sobre el Acceso y Permanencia en la Educación (ENAPE 2021)* ([www.inegi.org.mx](https://www.inegi.org.mx)).
+- **Fuente oficial:** Instituto Nacional de Estadística y Geografía (**INEGI**) — *Encuesta Nacional sobre el Acceso y Permanencia en la Educación (ENAPE 2021)* ([www.kaggle.com](https://www.kaggle.com/datasets/renecardoso/national-survey-on-school-dropout)).
 - **Adaptación del dataset:** René Cardoso (versión procesada de la ENAPE 2021).
 
 > Este análisis tiene fines académicos y exploratorios; para cifras oficiales y metodología completa, consulta directamente el portal del INEGI.
